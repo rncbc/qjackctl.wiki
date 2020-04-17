@@ -25,4 +25,10 @@ if ac_fn_cxx_try_compile "$LINENO"; then :
 fi
 ```
 
+If `configure` gives out an error or warning about an invalid `sed` option, install `gnu-sed` and set your path in this session to prefer it:
+```
+brew install gnu-sed
+export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
+```
+
 Now it should build as expected.
